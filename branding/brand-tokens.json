@@ -13,12 +13,23 @@
     "acento_texto": "#163309",
     "texto": "#1a1a1a",
     "tenue": "#6b7280",
-    "linea": "#d1d5db"
+    "linea": "#d1d5db",
+    "noche": "#0C0E13"
   },
   "color_uso": {
     "$nota": "Reglas de USO del color (ver BRANDING.md §Colores). No son valores nuevos; gobiernan dónde se aplica cada token.",
     "$scope": "DOS paletas por medio (decisión branding 2026-06-02): `color.*` (este bloque) = DOCUMENTOS / print / landing estática (mundo PT Serif). `ux.superficie.*` = APPS interactivas (mundo IBM Plex Sans — sistema/UI V8 (la Helvetica Condensed es de FXCKBOY, no de V8), soporta light/dark). `color.tenue`≈`ux.*.fg_mute` y `color.linea`≈`ux.*.line` son análogos por medio, valores distintos a propósito; no unificar.",
     "primario": "fondo base, títulos, reglas",
+    "noche": {
+      "rol": "casi negro de la casa: el matiz de color.primario (≈224°, azul grafito) llevado casi al fondo. No es negro puro: conserva la familia del #262b39 y no se ve vacío en la pantalla de inicio.",
+      "degradado_noche": {
+        "$nota": "Fondo del ícono PWA de Studio (Andy 2026-11-04: «un color casi negro bien bonito»). Vertical, de arriba hacia abajo: arranca en ux.superficie.dark.bg_deep (el mismo valor, no uno nuevo) y baja a color.noche — luz cenital muy sutil. Blanco #FFFFFF encima: 16.83:1 en el punto más claro, 18.23:1 a la altura de las letras, 19.30:1 abajo (WCAG AAA).",
+        "desde": "#1A1D26",
+        "hasta": "#0C0E13",
+        "direccion": "vertical"
+      },
+      "uso": "fondo de íconos de app oscuros a pedido (hoy solo Studio). No reemplaza a primario como fondo de documentos ni a ux.superficie.dark.bg en apps."
+    },
     "acento": {
       "rol": "acento vivo — destello, no superficie (única superficie permitida: el botón de acción, ver boton_accion — Andy 2026-10-25)",
       "permitido": [

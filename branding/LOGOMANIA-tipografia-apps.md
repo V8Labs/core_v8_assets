@@ -114,6 +114,12 @@ comms, launchers y rutas del ecosistema entero, sin ganancia visible para nadie)
       v8labs/propuestas/iconos-xo-v8-pos-20261027/`); V8, POS y Boletín se editaron a mano (la
       letra plateada en degradado y la placa plateada no entran en el contrato del script, que
       solo recolorea con hex plano).
+    - **Excepción — Studio en casi negro** (Andy 2026-11-04, al reinstalar la PWA: «un color casi
+      negro bien bonito»): placa en degradado vertical `#1A1D26→#0C0E13` (`color_uso.noche.
+      degradado_noche` en brand-tokens.json; arriba `ux.superficie.dark.bg_deep`, abajo
+      `color.noche`) + letra blanca `#FFFFFF` (16.83:1 en el punto más claro). Mismo wordmark,
+      mismas proporciones. Juego en `core_v8_brand/brands/v8labs/logotipos/apps/studio/pwa/`,
+      generado con `core_v8_brand/scripts/pwa-icon-wordmark.py`.
     - Ej.: `app-icons/boletin/boletin-app-icon-*`.
     - 🗑️ Queda fuera de uso como ícono `boletin-app-avatar-oro-1024.png` (era un avatar de
       perfil, apaisado y con aire muerto arriba y abajo); sigue sirviendo de foto de perfil.
