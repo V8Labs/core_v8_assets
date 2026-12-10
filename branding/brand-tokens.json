@@ -262,13 +262,13 @@
           "danger": "#FF6B58"
         },
         "light": {
-          "bg": "#E4E5E7",
-          "bg_deep": "#D2D4D7",
-          "fg": "#1F1F21",
-          "fg_mute": "#56585E",
-          "line": "#B0B2B7",
-          "accent": "#33363B",
-          "accent_on": "#F2F2F4",
+          "bg": "#F7F7F7",
+          "bg_deep": "#FFFFFF",
+          "fg": "#111111",
+          "fg_mute": "#5C5C61",
+          "line": "#D4D4D8",
+          "accent": "#3A3A3F",
+          "accent_on": "#FFFFFF",
           "warn": "#6F4E00",
           "danger": "#A81309"
         }
