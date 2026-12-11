@@ -100,20 +100,20 @@ comms, launchers y rutas del ecosistema entero, sin ganancia visible para nadie)
       en la home screen las apps V8 se reconocen entre sí por el fondo. La paleta propia de la
       app (ej. crema/oro de Boletín) vive en el logo y en la foto de perfil, no acá.
     - **Excepción — XO, V8 y el par POS/Boletín-Vendedores** (Andy 2026-10-27, swap 2026-10-29,
-      ajuste POS 2026-10-29 tarde): son las apps que se abren todo el día y se confundían en la
-      pantalla de inicio. Mismo dibujo, otra placa. Estado vigente:
+      ajuste POS 2026-10-29 tarde, POS a negro 2026-12-10): son las apps que se abren todo el día
+      y se confundían en la pantalla de inicio. Mismo dibujo, otra placa. Estado vigente:
       **XO** lima `#A2E771` + letra `#262b39` (sin cambios, pendiente de diálogo) ·
       **V8** `#262b39` + letra lima `#A2E771` (tomó la placa que tenía POS) ·
-      **POS** y **Boletín/Vendedores** (ícono de boletin.app, `app-icons/boletin/boletin-icon*`)
-      comparten paleta — plateado degradado `#F4F5F7→#C9CDD3→#8E939F` (diagonal) de placa +
-      letra `#262b39` — porque son el mismo par de apps (Andy, 29-oct tarde: "para el POS será
-      así, solo que se diferencian en que la vendedora tiene el ícono de boletín.app y la otra
-      el de POS"). El resto de las apps sigue en `#262b39`/blanco. Juegos en
-      `app-icons/{xo,v8,pos,boletin}/`. XO se recoloreó con
-      `core_v8_brand/scripts/app-icon-recolor.py` (láminas del 27-oct: `core_v8_brand/brands/
-      v8labs/propuestas/iconos-xo-v8-pos-20261027/`); V8, POS y Boletín se editaron a mano (la
-      letra plateada en degradado y la placa plateada no entran en el contrato del script, que
-      solo recolorea con hex plano).
+      **Boletín/Vendedores** (ícono de boletin.app, `app-icons/boletin/boletin-icon*`) plateado
+      degradado `#F4F5F7→#C9CDD3→#8E939F` (diagonal) de placa + letra `#262b39` ·
+      **POS** (la caja, pos.boletin.app) negro plano `#000000` + letra blanca `#FFFFFF`, sin
+      degradado (Andy 2026-12-10, D-35864: «cambiemos el logo del pos por un fondo negro y pos en
+      letra blanca»; hasta ese día compartía la paleta plateada de Boletín/Vendedores). El resto
+      de las apps sigue en `#262b39`/blanco. Juegos en `app-icons/{xo,v8,pos,boletin}/`. XO se
+      recoloreó con `core_v8_brand/scripts/app-icon-recolor.py` (láminas del 27-oct:
+      `core_v8_brand/brands/v8labs/propuestas/iconos-xo-v8-pos-20261027/`); V8, POS y Boletín se
+      editaron a mano (la letra plateada en degradado y la placa plateada no entran en el
+      contrato del script, que solo recolorea con hex plano) y sus PNG salen con `rsvg-convert`.
     - **Excepción — Studio en casi negro** (Andy 2026-11-04, al reinstalar la PWA: «un color casi
       negro bien bonito»): placa en degradado vertical `#1A1D26→#0C0E13` (`color_uso.noche.
       degradado_noche` en brand-tokens.json; arriba `ux.superficie.dark.bg_deep`, abajo
