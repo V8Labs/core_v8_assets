@@ -250,7 +250,7 @@
         }
       },
       "retailer": {
-        "$nota": "Colores de ESTADO de boletin (tienda y pos), aprobados por Andy el 2026-12-10 (lámina branding V8-RMP-5341, D-36088; asentados V8-RMP-5343). Azul = positivo (disponible, pagado, enviado, lo principal); rojo = error, cancelado, faltante; amarillo = pendiente o atención. Lo que está en curso sin que nadie tenga que hacer nada, lo informativo y la etiqueta de entidad del buscador van en GRIS: letra fg_mute, borde line, fondo fg al 7 % (no hay token de color propio, y no usan ux.info). Cada tono trae tres formas: LETRA suelta (accent/danger/warn, también el borde), RELLENO (*_fill con su letra *_fill_on) y CHIP SUAVE (*_soft con su letra *_soft_on). Los *_soft son el tono mezclado sobre bg_deep (light 9 % azul y rojo, 30 % del amarillo vivo; dark 16 % azul y rojo, 14 % amarillo) — es lo que pinta Tailwind con bg-v8-x/NN sobre la superficie. En claro el amarillo vivo #FFD400 NO es letra (1.4:1 sobre blanco): va de fondo con letra #111111, y la letra suelta es el ocre #6F4E00. En oscuro la letra azul es #8A9CFF, pero el relleno sigue siendo el #1F45FF de la caja POS con letra blanca. Medido con core_v8_brand/scripts/roles-contraste.py: todas las letras pasan AA 4.5:1 sobre bg, bg_deep, relleno y chip. Una excepción: el borde claro warn_border #B38F00 da 3.07:1 sobre bg_deep pero 2.86:1 sobre bg (#F7F7F7), bajo el 3:1 de un borde. Se deja el valor aprobado; #AE8B00 es el cambio mínimo que pasa en los dos (3.02 y 3.23).",
+        "$nota": "Colores de ESTADO de boletin (tienda y pos), aprobados por Andy el 2026-12-10 (lámina branding V8-RMP-5341, D-36088; asentados V8-RMP-5343). Azul = positivo (disponible, pagado, enviado, lo principal); rojo = error, cancelado, faltante; amarillo = pendiente o atención. Lo que está en curso sin que nadie tenga que hacer nada, lo informativo y la etiqueta de entidad del buscador van en GRIS: letra fg_mute, borde line, fondo fg al 7 % (no hay token de color propio, y no usan ux.info). Cada tono trae tres formas: LETRA suelta (accent/danger/warn, también el borde), RELLENO (*_fill con su letra *_fill_on) y CHIP SUAVE (*_soft con su letra *_soft_on). Los *_soft son el tono mezclado sobre bg_deep (light 9 % azul y rojo, 30 % del amarillo vivo; dark 16 % azul y rojo, 14 % amarillo) — es lo que pinta Tailwind con bg-v8-x/NN sobre la superficie. En claro el amarillo vivo #FFD400 NO es letra (1.4:1 sobre blanco): va de fondo con letra #111111, y la letra suelta es el ocre #6F4E00. En oscuro la letra azul es #8A9CFF, pero el relleno sigue siendo el #1F45FF de la caja POS con letra blanca. Medido con core_v8_brand/scripts/roles-contraste.py: todas las letras pasan AA 4.5:1 sobre bg, bg_deep, relleno y chip. El borde claro warn_border es #AA8800 (3.15:1 sobre bg y 3.37:1 sobre bg_deep, sobre el 3:1 de un borde); reemplaza al #B38F00 de la lámina, que daba 2.86:1 sobre bg (corrección de medición, V8-RMP-5351).",
         "dark": {
           "bg": "#1F1F21",
           "bg_deep": "#141416",
@@ -291,7 +291,7 @@
           "danger_fill_on": "#FFFFFF",
           "warn_fill": "#FFD400",
           "warn_fill_on": "#111111",
-          "warn_border": "#B38F00",
+          "warn_border": "#AA8800",
           "accent_soft": "#EBEEFF",
           "accent_soft_on": "#1F45FF",
           "danger_soft": "#FAEAE9",
